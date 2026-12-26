@@ -1,8 +1,8 @@
 {
-  "uiVersion": 4,
-  "uiSha256": "2dbe5f5d9568e8c341dd9f359c089c5cc6fee6b52735f7d754ef4827e6f250a2",
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkSha256": "30c6e2b5bcc10249083033974b7212ea601e97125e915ad6cbfd2483cfa6e1cf",
-  "apkUrl": "https://github.com/Adonias864/FreeTube/releases/download/v1.1.0/FreeTube.apk"
+  "uiVersion": 5,
+  "uiSha256": "2a509070097dd8a39fbbda43ba8e408c11d65b225338bb897e6c141049f0b3da",
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "apkSha256": "e22e7bca43049f42da35daec020e715a36788a54b4722b3a18ac668664c13b07",
+  "apkUrl": "https://github.com/Adonias864/FreeTube/releases/download/v1.1.1/FreeTube.apk"
 }
